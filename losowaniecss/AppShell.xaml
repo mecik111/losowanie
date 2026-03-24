@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="losowaniecss.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:losowaniecss.Views"
+    Title="System losowania osoby do odpowiedzi"
+    Shell.BackgroundColor="{StaticResource Primary}"
+    Shell.ForegroundColor="{StaticResource White}"
+    Shell.TitleColor="{StaticResource White}">
+    <Shell.Resources>
+        <StyleSheet Source="Resources/Styles/app.css"/>
+    </Shell.Resources>
+
+    <ShellContent
+        Title="System losowania osoby do odpowiedzi"
+        ContentTemplate="{DataTemplate views:MainPage}"
+        Route="MainPage" />
+
+</Shell>
